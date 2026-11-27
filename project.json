@@ -1,0 +1,12 @@
+{
+  "number": 80,
+  "name": "CanaryStatsLab",
+  "short": "Sequential evaluation looks",
+  "summary": "Compare unadjusted and union-corrected interim statistical checks in bounded synthetic trials.",
+  "scope": "Predeclared sequential-look simulation using conservative Hoeffding bounds for independent bounded trials. No actual rollout, rollback automation or real-service decision guarantee.",
+  "skills": [
+    "Python",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

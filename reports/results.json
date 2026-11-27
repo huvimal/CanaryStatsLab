@@ -1,0 +1,53 @@
+{
+  "project": "CanaryStatsLab",
+  "number": 80,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-11-27T04:40:39Z",
+  "duration_seconds": 0.2250077724456787,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "3183c2ce55853ac472845d8181cebe5bccd513b1c54b4c9f7fa4d00762a7aa41",
+    "project.json": "7b778c333a0cd87bc40dbbb160420d2d9a0b4e08bf7963678dcd4eb5cf0ca6b9",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "simulation": [
+      {
+        "injected_accuracy_gain": 0,
+        "uncorrected_alarm_fraction": 0.0,
+        "five_look_union_corrected_alarm_fraction": 0.0
+      },
+      {
+        "injected_accuracy_gain": 0.2,
+        "uncorrected_alarm_fraction": 0.8575,
+        "five_look_union_corrected_alarm_fraction": 0.595
+      }
+    ],
+    "interim_sample_sizes": [
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "checks": [
+      "Identical systems never trigger positive improvement",
+      "Clear bounded improvement triggers"
+    ],
+    "scope": "Predeclared sequential-look simulation using conservative Hoeffding bounds for independent bounded trials. No actual rollout, rollback automation or real-service decision guarantee."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}
